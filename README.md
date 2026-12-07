@@ -1,17 +1,85 @@
-# note_app
 
-A new Flutter project.
+# 📝 Note App
 
-## Getting Started
+A Flutter-based Note Taking App that helps users create, organize, edit, and manage their personal notes with a clean and simple user interface.
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- Create new notes
+- Edit existing notes
+- Delete notes with confirmation
+- Set note priority (Low, Medium, High)
+- Filter notes by priority
+- Local data storage using Drift
+- Light and Dark theme
+- Save theme preference
+- Profile image selection
+- Reusable custom widgets
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🛠️ Technologies Used
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- Riverpod – State Management
+- Drift – Local Database
+- SQLite – Database
+- SharedPreferences – Theme Preference
+- Image Picker – Profile Image Selection
+
+## 🏗️ Architecture
+
+The project follows a layered architecture to separate business logic, data management, and UI.
+
+Database → DAO → Local Data Source → Repository → Provider → UI
+
+## 📱 Screenshots
+
+<!-- Add your app screenshots here -->
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Flutter SDK
+- Dart SDK
+- Android Studio or VS Code
+
+### Installation
+
+1. Clone the repository:
+
+   git clone YOUR_GITHUB_REPOSITORY_URL
+
+2. Navigate to the project:
+
+   cd note_app
+
+3. Install dependencies:
+
+   flutter pub get
+
+4. Generate Drift database code:
+
+   dart run build_runner build --delete-conflicting-outputs
+
+5. Run the application:
+
+   flutter run
+
+## 📂 Project Structure
+
+lib/
+├── core/
+│   ├── database/
+│   └── providers/
+│
+├── features/
+│   └── notes/
+│       ├── data/
+│       ├── model/
+│       └── presentation/
+
+## 👨‍💻 Developer
+
+Flutter Developer | Dart | Flutter | Riverpod
+
