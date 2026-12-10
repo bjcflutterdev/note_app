@@ -1,18 +1,94 @@
-
 # 📝 Note App
 
-A new Flutter project.
+A Flutter Note Taking Application built with **Flutter, Dart, Riverpod, and Drift Database**.
 
-## Getting Started
+The app allows users to create, edit, delete, search, and organize notes with priority, category, date, and time.
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- 📝 Create, edit, and delete notes
+- 🔍 Search notes
+- 🏷️ Categorize notes
+- 🚦 Set note priority (Low, Medium, High)
+- 📅 Select date and time
+- 🌙 Light and Dark Mode
+- 👤 Profile page
+- 🖼️ Profile image selection
+- 💾 Store notes locally using Drift Database
+- ⚡ State management using Riverpod
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🛠️ Technologies Used
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- Riverpod
+- Drift Database
+- SQLite
+- SharedPreferences
+- Image Picker
+
+## 🏗️ Architecture
+
+The project follows a layered architecture:
+
+```text
+Table
+  ↓
+AppDatabase
+  ↓
+DAO
+  ↓
+Local Data Source
+  ↓
+Repository
+  ↓
+Riverpod Provider
+  ↓
+UI
+```
+
+## 📱 Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Add Note
+![Add Note](screenshots/add%20Note.png)
+
+### Edit Note
+![Edit Note](screenshots/edit%20%20note.png)
+
+### Settings
+![Settings](screenshots/setting.png)
+
+## 🚀 Getting Started
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/bjcflutterdev/note_app
+```
+
+2. Navigate to the project:
+
+```bash
+cd note_app
+```
+
+3. Install dependencies:
+
+```bash
+flutter pub get
+```
+
+4. Run the application:
+
+```bash
+flutter run
+```
+
+## 👨‍💻 Developer
+
+**BJC Dev**
+
+Flutter Developer | Learning and Building Mobile Applications
