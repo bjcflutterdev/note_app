@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter/material.dart';
 import 'package:note_app/features/auth/presentation/pages/login_page.dart';
+import 'package:note_app/features/notes/presentation/pages/profile_image.dart';
 import 'package:note_app/features/notes/presentation/providers/navbar_provider.dart';
 import 'package:note_app/features/notes/presentation/providers/theme_mode_provider.dart';
 import 'package:note_app/features/notes/presentation/widgets/custom_listile.dart';
@@ -48,6 +49,10 @@ class SettingsPage extends ConsumerWidget {
                         leading: Icon(Icons.person),
                         title: 'Profile details',
                         trailing: Icon(Icons.chevron_right),
+                        onTap: () => Navigator.push(
+                          context,
+                          MaterialPageRoute(builder: (_) => ProfileImage()),
+                        ),
                       ),
                     ),
                     Card(
@@ -144,9 +149,7 @@ class SettingsPage extends ConsumerWidget {
                           );
 
                           if (shouldSignOut == true && context.mounted) {
-                            ref
-                                .read(navbarProvider.notifier)
-                                .currentIndex(0);
+                            ref.read(navbarProvider.notifier).currentIndex(0);
                             Navigator.of(context).pushAndRemoveUntil(
                               MaterialPageRoute(
                                 builder: (_) => const LoginPage(),
